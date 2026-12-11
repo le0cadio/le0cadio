@@ -4,8 +4,6 @@ About Me 🤔
 - My name is Leo, I was born in Brazil, and currently I live in São Paulo. I graduated in computer science bachelor and sometimes I make cool things with it
 
 
-- 🔭   Software Engineer / DevOPS
-
   
   ##
 feel free to contact me at
